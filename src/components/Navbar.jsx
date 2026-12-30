@@ -14,7 +14,7 @@ function Navbar() {
                 }
             </div>
             <div>
-                <a href="https://drive.google.com/file/d/1woQQ-nM3BOBarvOdZ-bmIYUq_03e8QnM/view?usp=sharing" target='blank'><Button className=" bg-sky-400 text-white hover:bg-sky-500 hover:text-white dark:bg-sky-400 dark:text-white rounded-full transform transition-transform duration-300 hover:scale-110 hover:shadow-lg px-3 py-4 text-sm sm:px-5 sm:py-4"><FileUser />Resume</Button></a>
+                <a href="https://drive.google.com/file/d/1qquX6tHVvBGZJAGdgD3_o60iyp9Ro4qB/view?usp=sharing" target='blank'><Button className=" bg-sky-400 text-white hover:bg-sky-500 hover:text-white dark:bg-sky-400 dark:text-white rounded-full transform transition-transform duration-300 hover:scale-110 hover:shadow-lg px-3 py-4 text-sm sm:px-5 sm:py-4"><FileUser />Resume</Button></a>
             </div>
         </div>
     )
